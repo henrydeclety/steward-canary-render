@@ -1,0 +1,7 @@
+{
+  "name": "canary-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend-service canary for Railway/Render/Fly (stdout logging, /api/boom + /__chaos).",
+  "scripts": { "start": "node server.js" }
+}
